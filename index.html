@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Group 8's Clear Canals, Flood-Free Markets community project for the Public Market in Barangay Poblacion, Tagbina.">
+<title>Clear Canals, Flood-Free Markets | Group 8</title>
+<style>
+:root{--navy:#0b1733;--blue:#1677c8;--sky:#a8ddf7;--yellow:#ffdc55;--ink:#17233b;--muted:#5b6880;--paper:#f4f8fc;--white:#fff;--line:#dce6f0}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #07112633}
+.nav{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;letter-spacing:.3px;color:var(--yellow);font-size:1rem;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:.88rem;text-decoration:none;color:#eaf4ff}
+nav a:hover{color:var(--yellow)}
+.hero{background:linear-gradient(120deg,#0b1733 0%,#102d59 70%,#1769a8 100%);color:white;padding:76px 22px 70px;overflow:hidden}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+.kicker{color:var(--yellow);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.04;margin:12px 0 18px;max-width:760px}
+.hero p{font-size:1.08rem;color:#e3efff;max-width:650px}
+.hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:22px;padding:24px;backdrop-filter:blur(4px)}
+.water{height:155px;border-radius:15px;background:linear-gradient(180deg,#b9e8ff 0 27%,#3199db 28% 100%);position:relative;overflow:hidden;margin-bottom:18px}
+.water:before,.water:after{content:"";position:absolute;left:-10%;width:120%;height:45px;border-radius:50%;border-top:7px solid #e7f8ff;transform:rotate(-5deg)}
+.water:before{top:62px}.water:after{top:105px;left:-5%;border-color:#75caff}
+.pill{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;border-radius:30px;padding:7px 13px;font-size:.8rem}
+.meta{font-size:.9rem;color:#d6e8ff}
+main{max-width:1120px;margin:auto;padding:26px 22px 70px}
+section{padding:48px 0;scroll-margin-top:76px}
+.section-label{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:2px;font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:7px 0 14px;color:var(--navy)}
+.lead{max-width:780px;color:var(--muted);font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 8px 24px #10294b0a}
+.card h3{margin:8px 0;color:var(--navy);font-size:1.12rem}
+.icon{width:42px;height:42px;border-radius:12px;background:#e7f5ff;display:grid;place-items:center;font-size:1.3rem}
+.stat{font-size:2rem;font-weight:900;color:var(--blue);line-height:1.1;margin:10px 0}
+.small{font-size:.9rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.highlight{background:var(--navy);color:white;border-radius:20px;padding:28px}
+.highlight h3{color:var(--yellow);margin-top:0}
+.highlight p{color:#e4edfa}
+ul.clean{padding-left:20px}
+.solution{background:#eaf5ff;border:1px solid #cfe7fa;border-radius:22px;padding:28px;margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.step{background:white;border-radius:14px;padding:18px;border:1px solid #d8eaf8}
+.step b{display:block;color:var(--blue);margin-bottom:5px}
+.risk{border-left:5px solid #e5b62c;background:#fff9e6;padding:18px 20px;border-radius:0 12px 12px 0;margin-top:20px}
+.team{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.person{background:white;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:.92rem}
+footer{background:var(--navy);color:#dbe8fa;padding:34px 22px}
+.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer strong{color:var(--yellow)}
+.source-list{padding-left:20px;color:var(--muted)}
+.btn{display:inline-block;margin-top:12px;background:var(--yellow);color:var(--navy);padding:11px 17px;border-radius:30px;text-decoration:none;font-weight:800}
+@media(max-width:760px){.hero-inner,.two{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:10px 15px}.hero{padding-top:52px}.hero-card{max-width:500px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a class="brand" href="#home">GROUP 8 · CLEAR CANALS</a>
+  <nav aria-label="Main navigation">
+   <a href="#about">About</a><a href="#findings">Findings</a><a href="#problem">The Problem</a><a href="#solution">Our Solution</a><a href="#impact">STS & Safety</a><a href="#team">Team</a>
+  </nav>
+ </div>
+</header>
+<div class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="kicker">Community investigation · GE-STS & Living in the IT Era</div>
+   <h1>Clear Canals,<br><span style="color:var(--yellow)">Flood-Free Markets</span></h1>
+   <p>A community-focused proposal to help reduce flooding around the Public Market in Barangay Poblacion, Tagbina through proper waste segregation, canal monitoring, and community flood reporting.</p>
+   <span class="pill">BSBA-FM 2B · GROUP 8</span>
+  </div>
+  <div class="hero-card">
+   <div class="water" aria-hidden="true"></div>
+   <h3 style="margin:0 0 5px;color:var(--yellow)">A cleaner canal. A safer market.</h3>
+   <div class="meta">A proposed community canal care and flood monitoring concept.</div>
+  </div>
+ </div>
+</div>
+<main>
+<section id="about">
+ <div class="section-label">01 · Project overview</div>
+ <h2>Where and how we investigated</h2>
+ <p class="lead">Our group visited the Public Market in Barangay Poblacion, Tagbina. We used a 30-minute interview and site observation to understand how flooding affects people in the area.</p>
+ <div class="grid">
+  <article class="card"><div class="icon">📍</div><h3>Investigation site</h3><p>Public Market, Barangay Poblacion, Tagbina.</p></article>
+  <article class="card"><div class="icon">🗣️</div><h3>People we talked to</h3><p>2 residents near a canal or flooded road, 2 vendors, and 1 student.</p></article>
+  <article class="card"><div class="icon">🔎</div><h3>Method</h3><p>30-minute interview and direct site observation.</p></article>
+ </div>
+</section>
+<section id="findings">
+ <div class="section-label">02 · Investigation results</div>
+ <h2>Three key findings</h2>
+ <p class="lead">The group investigation identified prolonged floodwater, vendor displacement, and drainage conditions as important concerns.</p>
+ <div class="grid">
+  <article class="card"><div class="icon">🌧️</div><div class="stat">2–3 days</div><h3>Prolonged submersion</h3><p>Floodwater remained for around 2 to 3 days after heavy rain, according to the presentation findings.</p></article>
+  <article class="card"><div class="icon">🏪</div><h3>Forced stall relocation</h3><p>Vendors evacuated or moved their stalls to protect their goods and crops from floodwater.</p></article>
+  <article class="card"><div class="icon">🚧</div><h3>Blocked drainage</h3><p>The identified contributing conditions were small canals, low drainage capacity, and unsegregated trash.</p></article>
+ </div>
+</section>
+<section id="problem">
+ <div class="section-label">03 · Problem statement</div>
+ <h2>Flooding puts market livelihoods at risk</h2>
+ <div class="two">
+  <div class="highlight">
+   <h3>The challenge</h3>
+   <p>Local market vendors face recurring floods caused by narrow canals, low drainage, and improper waste segregation. Floodwater can linger for 2 to 3 days, forcing vendors to evacuate to save their goods and crops.</p>
+  </div>
+  <div class="card">
+   <h3>Who is affected?</h3><p>Local market vendors and crop sellers.</p>
+   <h3>What happens?</h3><p>Vendors are forced to evacuate, while goods and crops are put at risk.</p>
+   <h3>Duration and recency</h3><p>The presentation reports 2–3 days of submersion and notes that the area had flooded 2 days before the investigation presentation.</p>
+  </div>
+ </div>
+</section>
+<section id="solution">
+ <div class="section-label">04 · Proposed response</div>
+ <h2>Community Canal Care and Flood Monitoring System</h2>
+ <p class="lead">Our proposed system focuses on prevention, observation, and community reporting. It is a project concept, not a claim that a live monitoring system has already been installed.</p>
+ <div class="solution">
+  <div class="steps">
+   <div class="step"><b>01 · Waste segregation</b><p>Encourage residents and market users to separate waste and dispose of it properly so trash is less likely to block canals.</p></div>
+   <div class="step"><b>02 · Canal monitoring</b><p>Use a monitoring board to communicate observed canal conditions and help the community pay attention to drainage concerns.</p></div>
+   <div class="step"><b>03 · Flood reporting concept</b><p>Provide a QR-based reporting concept so residents can report clogged drainage or flooding for follow-up and verification.</p></div>
+  </div>
+ </div>
+ <div class="risk"><strong>Important:</strong> The PDF presents QR-based reporting as a concept. A working report form, live canal sensor, and real-time alert service would need to be developed and maintained separately.</div>
+</section>
+<section id="impact">
+ <div class="section-label">05 · Science, Technology & Society</div>
+ <h2>Why this project matters</h2>
+ <div class="grid">
+  <article class="card"><div class="icon">🔬</div><h3>Science</h3><p>Understanding water flow, drainage, and how waste can block canals.</p></article>
+  <article class="card"><div class="icon">📱</div><h3>Technology</h3><p>Using a monitoring board and QR-based reporting system as proposed tools.</p></article>
+  <article class="card"><div class="icon">🤝</div><h3>Society</h3><p>Encouraging residents to maintain clean canals and report problems.</p></article>
+ </div>
+ <div class="risk"><strong>Possible risk: privacy and inaccurate reports.</strong><br>Personal information or incorrect reports may be shared through a reporting system. Reports should be verified, and personal information should be protected.</div>
+</section>
+<section id="team">
+ <div class="section-label">06 · Project team</div>
+ <h2>Group 8 · BSBA-FM 2B</h2>
+ <div class="team">
+  <span class="person">Jhonmark Dionaldo</span><span class="person">Shainyn Gabison</span><span class="person">Jessa May Labasa</span><span class="person">Janel Mascariola</span><span class="person">Willy Matildo</span><span class="person">Earl Ocay</span><span class="person">Rolyn Timbas</span>
+ </div>
+</section>
+<section id="sources">
+ <div class="section-label">07 · References</div>
+ <h2>Sources and acknowledgements</h2>
+ <ol class="source-list">
+  <li>Community investigation: group interviews and observations at the Public Market, Barangay Poblacion, Tagbina.</li>
+  <li>Project guidelines: “Final Requirements: Technology for Social Good” course instructions.</li>
+  <li>Prototype design: Community Canal Care and Flood Monitoring System, proposed concept developed by Group 8.</li>
+  <li>Prototype image: AI-generated visual created with ChatGPT (OpenAI), as credited in the presentation.</li>
+  <li>Presentation design: Canva presentation layout and design elements, where applicable.</li>
+ </ol>
+</section>
+</main>
+<footer><div class="footer-inner"><div><strong>CLEAR CANALS, FLOOD-FREE MARKETS</strong><br>Group 8 · BSBA-FM 2B</div><div>Community awareness begins with clean canals<br><span style="font-size:.85rem">Based on the group's 9-page project presentation.</span></div></div></footer>
+</body>
+</html>
